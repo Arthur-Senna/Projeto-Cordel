@@ -57,7 +57,7 @@ p{
     font-size: 18px;
 }
 .paragrafo{
-    width: 218px;
+    width: 237px;
     line-height: 2em;
     padding: 10px;
 }
@@ -89,7 +89,7 @@ footer{
     background-color: black;
     color: #ffffff;
     padding: 5px;
-     text-align: center;
+    text-align: center;
 }
 footer > p{
     padding: 0%;
